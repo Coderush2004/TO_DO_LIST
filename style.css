@@ -1,0 +1,148 @@
+/* style.css defines the look of the page */
+/* Global reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial;
+  margin: 0;
+  background: linear-gradient(135deg, #f0f4f8, #e8edf5);
+  color: #111;
+  line-height: 1.5;
+}
+
+/* Container */
+.container {
+  max-width: 640px;
+  margin: 48px auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 6px 24px rgba(3, 10, 18, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.container:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(3, 10, 18, 0.15);
+}
+
+/* Heading */
+h1 {
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 2rem;
+  color: #0b76ef;
+  letter-spacing: 0.5px;
+}
+
+/* Form */
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input#newTask {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 16px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+input#newTask:focus {
+  border-color: #0b76ef;
+  box-shadow: 0 0 4px rgba(11, 118, 239, 0.3);
+  outline: none;
+}
+
+/* Buttons */
+button {
+  padding: 12px 18px;
+  border: 0;
+  border-radius: 10px;
+  background: #0b76ef;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+button:hover {
+  background: #095fc5;
+}
+button:active {
+  transform: scale(0.97);
+}
+
+/* Task list */
+#tasks {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  margin-bottom: 10px;
+  border: 1px solid #f0f0f0;
+  border-radius: 10px;
+  background: #fafbfd;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+.task:hover {
+  background: #f5f9ff;
+  transform: translateX(2px);
+}
+
+.task .title {
+  flex: 1;
+  font-size: 16px;
+}
+.task.done .title {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* Action buttons */
+.icon-btn {
+  background: none;
+  border: 0;
+  cursor: pointer;
+  padding: 6px 8px;
+  border-radius: 8px;
+  font-size: 18px;
+  transition: background 0.2s ease;
+}
+.icon-btn:hover {
+  background: #eef3fb;
+}
+
+/* Metadata */
+small.meta {
+  color: #777;
+  font-size: 13px;
+  display: block;
+  margin-top: 2px;
+}
+
+/* Responsive tweaks */
+@media (max-width: 480px) {
+  .container {
+    margin: 20px;
+    padding: 16px;
+  }
+  h1 {
+    font-size: 1.6rem;
+  }
+  button {
+    font-size: 14px;
+    padding: 10px 14px;
+  }
+}

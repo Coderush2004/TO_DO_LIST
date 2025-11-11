@@ -1,0 +1,25 @@
+<!-- index.html is the frontend UI. It loads CSS and JS from static folder. -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Flask To‑Do</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>To‑Do List</h1>
+    <!-- Form to add a task -->
+    <form id="addForm">
+      <input id="newTask" placeholder="Add a new task..." autocomplete="off">
+      <button type="submit">Add</button>
+    </form>
+
+    <!-- Tasks will be listed here -->
+    <ul id="tasks"></ul>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
